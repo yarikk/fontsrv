@@ -78,7 +78,7 @@ using the same font:
 .B /sys/lib/fontsrv.map
 Font definitions.
 .SH SOURCE
-.B /sys/src/cmd/fontsrv
+.B https://github.com/yrk-lab/fontsrv
 .SH SEE ALSO
 .IR font (6)
 .SH BUGS
